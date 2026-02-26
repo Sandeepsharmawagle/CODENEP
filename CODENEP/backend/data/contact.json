@@ -1,0 +1,14 @@
+{
+  "sectionTitle": "Get In Touch",
+  "sectionSubtitle": "Contact Us",
+  "address": "123, Sector 50, Gurugram, Haryana 122018",
+  "phone": "+91 9540274407",
+  "email": "info@gurujihomes.in",
+  "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.2233913121413!2d77.0688!3d28.4595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDI3JzM0LjIiTiA3N8KwMDQnMDcuNyJF!5e0!3m2!1sen!2sin!4v1",
+  "socials": [
+    { "platform": "facebook", "url": "https://facebook.com" },
+    { "platform": "instagram", "url": "https://instagram.com" },
+    { "platform": "twitter", "url": "https://twitter.com" },
+    { "platform": "youtube", "url": "https://youtube.com" }
+  ]
+}

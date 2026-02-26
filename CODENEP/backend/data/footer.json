@@ -1,0 +1,29 @@
+{
+  "brandName": "GuruJi Homes",
+  "description": "Your trusted partner in real estate. We help you find the perfect property that matches your lifestyle and investment goals.",
+  "quickLinks": [
+    { "label": "Home", "href": "#home" },
+    { "label": "About Us", "href": "#about" },
+    { "label": "Projects", "href": "#projects" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "projectLinks": [
+    { "label": "Whispering Heights", "href": "/projects/1" },
+    { "label": "Adore Fantasy Street", "href": "/projects/2" },
+    { "label": "Adore The Legend-III", "href": "/projects/3" },
+    { "label": "Royal Orchid Villas", "href": "/projects/4" },
+    { "label": "Metro Heights", "href": "/projects/5" }
+  ],
+  "contactInfo": {
+    "address": "123, Sector 50, Gurugram, Haryana 122018",
+    "phone": "+91 9540274407",
+    "email": "info@gurujihomes.in"
+  },
+  "socials": [
+    { "platform": "facebook", "url": "https://facebook.com" },
+    { "platform": "instagram", "url": "https://instagram.com" },
+    { "platform": "twitter", "url": "https://twitter.com" },
+    { "platform": "youtube", "url": "https://youtube.com" }
+  ],
+  "copyright": "© 2024 GuruJi Homes. All rights reserved."
+}

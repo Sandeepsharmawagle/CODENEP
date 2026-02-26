@@ -1,0 +1,34 @@
+{
+  "sectionTitle": "Our Services",
+  "sectionSubtitle": "What We Offer",
+  "services": [
+    {
+      "id": "1",
+      "icon": "Home",
+      "title": "Buy a Property",
+      "description": "Find your dream home from our wide range of residential properties across prime locations.",
+      "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "2",
+      "icon": "Building2",
+      "title": "Sell a Property",
+      "description": "Get the best value for your property with our expert market analysis and wide buyer network.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "3",
+      "icon": "KeyRound",
+      "title": "Rent a Property",
+      "description": "Explore rental options that fit your budget and lifestyle, from apartments to luxury villas.",
+      "image": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "4",
+      "icon": "Handshake",
+      "title": "Property Consulting",
+      "description": "Get expert advice on real estate investments, legal matters, and property management.",
+      "image": "https://images.unsplash.com/photo-1560520031-3a4dc4e9de0c?w=400&h=300&fit=crop"
+    }
+  ]
+}

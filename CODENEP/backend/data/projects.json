@@ -1,0 +1,195 @@
+{
+  "sectionTitle": "Explore Properties",
+  "sectionSubtitle": "",
+  "projects": [
+    {
+      "id": "1",
+      "title": "Whispering Heights",
+      "location": "Sector 88, Faridabad",
+      "price": "₹1.5 Cr",
+      "type": "Villa",
+      "status": "Under Construction",
+      "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&h=400&fit=crop",
+      "bannerImage": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1920&h=800&fit=crop",
+      "aboutImage": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=500&h=400&fit=crop",
+      "area": "2468 Sq. Ft.",
+      "bedrooms": "4",
+      "bathrooms": "3",
+      "about": "Whispering Heights, Sector-88, Faridabad, is a premium residential area that offers luxury living in a secure, gated community. It covers 8 acres and consists of 6 high-rise towers, each with 19 floors, and 280 exclusive residences. Whispering Heights, one of the top Faridabad RERA registered projects, is registered with the ID RERA-PKL-FBD-141-2019. Apartments include 3+1 BHK and 4+1 BHK units, designed with premium specifications such as earthquake-resistant RCC frames and modular kitchens.",
+      "aboutDetails": "3+1 bhk size 1975 sqfeet\n4+1 bhk size 2468 sqfeet\nBooking amount: 6 lakh\nPayment plan:\n25% complete within 30 days\n25% On structure completion almost 1.5 to 2 years\nRest on possession\nFor more information\nCall us: 9540274407",
+      "amenities": ["Swimming Pool", "Badminton Court", "Play Area", "Yoga Deck", "Gymnasium", "Club House", "Lift", "Parking", "Security", "Power Backup", "Fire Sprinklers", "24x7 Security"],
+      "floorPlans": [
+        { "image": "https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=600&h=500&fit=crop", "title": "3+1 BHK", "description": "Elegant 3+1 BHK for modern Comfort. Our 3 BHK apartments balance style and comfort, offering modern layouts that maximize space. Area - 1975 Sq. Ft." },
+        { "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=600&h=500&fit=crop", "title": "4+1 BHK", "description": "Spacious 4+1 BHK for luxurious living. Enjoy a sophisticated design that complements your refined lifestyle. Area - 2468 Sq. Ft." }
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=500&h=350&fit=crop"
+      ],
+      "enquiryImage": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=500&fit=crop",
+      "developer": "GuruJi Homes Developers",
+      "possession": "Q4 2025"
+    },
+    {
+      "id": "2",
+      "title": "Adore Fantasy Street",
+      "location": "Sector 79, Faridabad",
+      "price": "₹65 Lakh",
+      "type": "Apartment",
+      "status": "Under Construction",
+      "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&h=400&fit=crop",
+      "bannerImage": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&h=800&fit=crop",
+      "aboutImage": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=500&h=400&fit=crop",
+      "area": "2.38 Acres",
+      "bedrooms": "3",
+      "bathrooms": "2",
+      "about": "Adore Fantasy Street is a thoughtfully planned residential project in Sector 79, Faridabad. With modern amenities and a strategic location, it provides an ideal living experience for families and professionals alike. The project features premium apartments with contemporary architecture and sustainable design principles.",
+      "aboutDetails": "2 BHK size 1200 sqfeet\n3 BHK size 1650 sqfeet\nBooking amount: 3 lakh\nFor more information\nCall us: 9540274407",
+      "amenities": ["Gym", "Jogging Track", "Community Hall", "Rain Water Harvesting", "Parking", "CCTV Surveillance", "Power Backup", "Lift", "Play Area", "Landscaped Gardens"],
+      "floorPlans": [
+        { "image": "https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=600&h=500&fit=crop", "title": "2 BHK", "description": "Compact and comfortable 2 BHK layout. Area - 1200 Sq. Ft." },
+        { "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=600&h=500&fit=crop", "title": "3 BHK", "description": "Spacious 3 BHK with modern amenities. Area - 1650 Sq. Ft." }
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=500&h=350&fit=crop"
+      ],
+      "enquiryImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=500&fit=crop",
+      "developer": "Adore Group",
+      "possession": "Mar 2026"
+    },
+    {
+      "id": "3",
+      "title": "Adore The Legend-III",
+      "location": "Sector 104, Faridabad",
+      "price": "₹95 Lakh",
+      "type": "Apartment",
+      "status": "Under Construction",
+      "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&h=400&fit=crop",
+      "bannerImage": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1920&h=800&fit=crop",
+      "aboutImage": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=500&h=400&fit=crop",
+      "area": "9.037 Acres",
+      "bedrooms": "3",
+      "bathrooms": "2",
+      "about": "Adore The Legend-III is a landmark project spread across 9.037 acres in Sector 104, Faridabad. Offering spacious 2 and 3 BHK apartments with modern amenities, it is designed for those who seek a luxurious and comfortable lifestyle. The project boasts of premium specifications and world-class infrastructure.",
+      "aboutDetails": "2 BHK size 1100 sqfeet\n3 BHK size 1500 sqfeet\nBooking amount: 5 lakh\nFor more information\nCall us: 9540274407",
+      "amenities": ["Swimming Pool", "Tennis Court", "Multipurpose Hall", "Senior Citizen Area", "Shopping Complex", "24/7 Water Supply", "Power Backup", "Lift", "Security", "Fire Safety"],
+      "floorPlans": [
+        { "image": "https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=600&h=500&fit=crop", "title": "2 BHK", "description": "Well-designed 2 BHK. Area - 1100 Sq. Ft." },
+        { "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=600&h=500&fit=crop", "title": "3 BHK", "description": "Premium 3 BHK layout. Area - 1500 Sq. Ft." }
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=500&h=350&fit=crop"
+      ],
+      "enquiryImage": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=500&fit=crop",
+      "developer": "Adore Group",
+      "possession": "Jun 2026"
+    },
+    {
+      "id": "4",
+      "title": "Royal Orchid Villas",
+      "location": "Sohna Road, Gurugram",
+      "price": "₹2.1 Cr",
+      "type": "Villa",
+      "status": "Under Construction",
+      "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop",
+      "bannerImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&h=800&fit=crop",
+      "aboutImage": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=500&h=400&fit=crop",
+      "area": "4200 Sq. Ft.",
+      "bedrooms": "5",
+      "bathrooms": "4",
+      "about": "Royal Orchid Villas is a luxury villa project on Sohna Road, Gurugram. Featuring Italian marble flooring, modular kitchens, and private gardens, these villas redefine premium living with attention to every detail.",
+      "aboutDetails": "5 BHK Villa size 4200 sqfeet\nBooking amount: 15 lakh\nFor more information\nCall us: 9540274407",
+      "amenities": ["Private Garden", "Modular Kitchen", "Italian Marble", "Home Automation", "Swimming Pool", "Club House", "Gymnasium", "24x7 Security", "Power Backup", "Parking"],
+      "floorPlans": [
+        { "image": "https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=600&h=500&fit=crop", "title": "5 BHK Villa", "description": "Luxurious 5 BHK villa with private garden. Area - 4200 Sq. Ft." }
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&h=350&fit=crop"
+      ],
+      "enquiryImage": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600&h=500&fit=crop",
+      "developer": "GuruJi Homes Developers",
+      "possession": "Sep 2025"
+    },
+    {
+      "id": "5",
+      "title": "Metro Heights",
+      "location": "Sector 77, Noida",
+      "price": "₹45 Lakh",
+      "type": "Apartment",
+      "status": "Ready to Move",
+      "image": "https://images.unsplash.com/photo-1574362848149-11496d93a7c7?w=600&h=400&fit=crop",
+      "bannerImage": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1920&h=800&fit=crop",
+      "aboutImage": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=500&h=400&fit=crop",
+      "area": "1200 Sq. Ft.",
+      "bedrooms": "2",
+      "bathrooms": "2",
+      "about": "Metro Heights is a ready-to-move-in residential complex in Sector 77, Noida. Located near the metro station, it offers excellent connectivity and is perfect for working professionals and small families.",
+      "aboutDetails": "2 BHK size 1200 sqfeet\nReady to move\nFor more information\nCall us: 9540274407",
+      "amenities": ["Metro Connectivity", "Modular Kitchen", "Power Backup", "Covered Parking", "Fire Safety", "Intercom", "Lift", "Security", "Play Area", "Gymnasium"],
+      "floorPlans": [
+        { "image": "https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=600&h=500&fit=crop", "title": "2 BHK", "description": "Compact 2 BHK near metro. Area - 1200 Sq. Ft." }
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500&h=350&fit=crop"
+      ],
+      "enquiryImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=500&fit=crop",
+      "developer": "Metro Developers",
+      "possession": "Ready"
+    },
+    {
+      "id": "6",
+      "title": "Palm Residency",
+      "location": "Greater Noida West",
+      "price": "₹55 Lakh",
+      "type": "Apartment",
+      "status": "Under Construction",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop",
+      "bannerImage": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1920&h=800&fit=crop",
+      "aboutImage": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=500&h=400&fit=crop",
+      "area": "1650 Sq. Ft.",
+      "bedrooms": "3",
+      "bathrooms": "2",
+      "about": "Palm Residency is a green residential development in Greater Noida West. Surrounded by lush greenery and equipped with modern amenities, it offers an escape from the hustle and bustle of city life.",
+      "aboutDetails": "3 BHK size 1650 sqfeet\nBooking amount: 4 lakh\nFor more information\nCall us: 9540274407",
+      "amenities": ["Green Landscape", "Yoga Area", "Amphitheatre", "Cycling Track", "Library", "Wi-Fi Campus", "Power Backup", "Lift", "Parking", "Security"],
+      "floorPlans": [
+        { "image": "https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=600&h=500&fit=crop", "title": "3 BHK", "description": "Spacious 3 BHK green living. Area - 1650 Sq. Ft." }
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=500&h=350&fit=crop",
+        "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=350&fit=crop"
+      ],
+      "enquiryImage": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600&h=500&fit=crop",
+      "developer": "Palm Developers",
+      "possession": "Dec 2026"
+    }
+  ]
+}

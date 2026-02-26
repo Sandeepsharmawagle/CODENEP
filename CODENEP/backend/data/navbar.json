@@ -1,0 +1,10 @@
+{
+  "logo": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=200&h=80&fit=crop",
+  "brandName": "GURUJI HOMES",
+  "links": [
+    { "label": "HOME", "href": "#home" },
+    { "label": "ABOUT", "href": "#about" },
+    { "label": "PROJECTS", "href": "#projects", "hasDropdown": true },
+    { "label": "CONTACT", "href": "#contact" }
+  ]
+}
